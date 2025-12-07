@@ -133,9 +133,9 @@ Run out of lives and face defeat - see your final score and choose to play again
 Watch the Doctor Who Space Invasion game in action:
 
 <p align="center">
-
-![Gameplay Video](images/gameplayRecording.mp4)
-
+  <video src="https://github.com/RobsonHarrison/com4023Cw1Pygame/wiki/images/gameplayRecording.mp4" controls width="600">
+    Your browser does not support the video tag. <a href="images/gameplayRecording.mp4">Download the video</a> instead.
+  </video>
 </p>
 
 ---
