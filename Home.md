@@ -128,5 +128,17 @@ Run out of lives and face defeat - see your final score and choose to play again
 
 ---
 
+## Gameplay Video
+
+Watch the Doctor Who Space Invasion game in action:
+
+<p align="center">
+
+![Gameplay Video](images/gameplayRecording.mp4)
+
+</p>
+
+---
+
 **Enjoy the game and may the TARDIS be with you!**
 
